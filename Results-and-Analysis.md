@@ -1,6 +1,6 @@
 # Results and Analysis
 
-Summary of findings from data modeling and visualizations.
+These findings show that the MLB did have success in changing some of the rules of the sport to decrease time and bring more fans into the stadiums. After analyzing our 15 teams and calculating the average percent change, we found that the MLB had a yearly decrease in attendance of about -1.8%. This may not seem to be significant, but with over a 6 year period and projections to continue year after year this would lead to a loss of millions of fans. Luckily for the MLB, following the rule change there was an increase in attendance by about 7.59%, which is significant when you think about the millions of people baseball draws into the games. We also find a significant difference in game time before and after the 2023 rule changes. Before, games lasted an average of 186.5 mins (~ 3 hr) and then dropped to 160.69 mins (~ 2 hr 40 mins) after the rules changed, which is about a 14 percent decrease in game time.
 
 ### Key Insights
 - Team performance trends over time
