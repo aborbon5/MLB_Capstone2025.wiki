@@ -9,7 +9,6 @@ Summary of findings from data modeling and visualizations.
 
 ### Visualizations
 ![AzDbacks_Attendance](https://github.com/user-attachments/assets/bf5e4102-ffd0-48d6-8b39-d26b4ce85e43)
-![AzDbacks_2014Attendance](https://github.com/user-attachments/assets/f1fc6013-71c8-4df4-8733-d4682cbb93f7)
 
 ![AzDbacks_ExpSmoothing_Before](https://github.com/user-attachments/assets/feb1acca-b61e-4c99-84d6-ccdd85bec1bc)
 ![AzDbacks_ExpSmoothing_After](https://github.com/user-attachments/assets/1563a97f-6cec-4228-9650-2cd2991e9196)
