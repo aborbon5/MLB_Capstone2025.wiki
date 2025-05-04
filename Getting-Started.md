@@ -17,9 +17,9 @@
 This project uses data stored in the `datasets/` folder. Here's an overview:
 
 ### Dataset Files
-- `alecfiveteams.xlsx`: Batting statistics per season
-- `AlexFiveTeams.xlsx`: Pitching data by player
-- `MarissaMasterMLB.xlsx`: Team-level statistics
+- `alecfiveteams.xlsx`: 
+- `AlexFiveTeams.xlsx`: 
+- `MarissaMasterMLB.xlsx`: 
 
 ### Source
 Data sourced from [Baseball Reference](https://www.baseball-reference.com/)
