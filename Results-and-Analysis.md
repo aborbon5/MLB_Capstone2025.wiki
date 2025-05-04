@@ -8,4 +8,4 @@ Summary of findings from data modeling and visualizations.
 - Accuracy of forecasting models
 
 ### Visualizations
-Include screenshots or links to important charts/plots from your analysis.
+![Arizona Diamondbacks: 10 year attendance plot](C:\Users\ual-laptop\Downloads\AzDbacks_Attendance.png)
