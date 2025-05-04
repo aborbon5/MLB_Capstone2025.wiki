@@ -1,7 +1,6 @@
 #### 3. 📂 **Datasets**
 
 ```markdown
-# Datasets
 
 This project uses data stored in the `datasets/` folder. Here's an overview:
 
