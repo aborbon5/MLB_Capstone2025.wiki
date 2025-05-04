@@ -24,5 +24,7 @@ These findings show that the MLB did have success in changing some of the rules 
 ![AzDbacks_Forecast_After](https://github.com/user-attachments/assets/22dc4f4f-b8e5-48c3-b416-7715c875de89)
 
 ![MLB_Gametime](https://github.com/user-attachments/assets/cc11f8b5-b277-41a8-993e-6ec86720173b)
+Arizona Diamondbacks Average Game Times before and after the Rule Changes.
 
 ![MLB_Findings](https://github.com/user-attachments/assets/2749bda6-bde4-4b0a-92fb-a9923e11406a)
+These are the results after analyzing our 15 teams and calculating both the average game times and the average change in yearly attendance before and after the rule changes in 2023. 
