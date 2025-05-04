@@ -15,4 +15,5 @@ Data sourced from [Baseball Reference](https://www.baseball-reference.com/)
 ### Preprocessing Notes
 - Added "Year" column
 - Double headers removed
+- 2020 attendance replaced with 0s
 - Data types cleaned
